@@ -1,0 +1,18 @@
+services:
+  banco:
+    image: ${IMAGE:-ghcr.io/viniciuslimafernandes/limas-bank:latest}
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Defina ADMIN_PASSWORD no .env}"
+      PLAYERS: "${PLAYERS:-12}"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    volumes:
+      - dados:/data
+
+volumes:
+  dados:

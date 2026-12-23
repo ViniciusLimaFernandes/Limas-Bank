@@ -1,0 +1,10 @@
+{
+  "name": "Banco Lima’s • Leilão de Natal",
+  "short_name": "Banco Lima’s",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf7eb",
+  "theme_color": "#103f35",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
